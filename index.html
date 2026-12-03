@@ -3,62 +3,80 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#071321" />
-  <meta name="description" content="Открой направления Кванториума и выбери свою технологическую вселенную." />
-  <title>Кванториум — центр технологий</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#101720" />
+  <title>Кванториум — фотоника</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <img class="virus-pointer" id="virusPointer" src="virus-cursor.svg" alt="" aria-hidden="true" />
-  <main class="shell" id="top">
+  <span class="virus-pointer" id="virusPointer" aria-hidden="true"><img src="virus-01.png" alt="" /></span>
+  <main class="dashboard">
+    <svg class="frame-art" viewBox="0 0 1280 720" preserveAspectRatio="none" aria-hidden="true">
+      <path class="frame-line" d="M42 14H506l12 10h386l12-10h332l14 14v327l-9 12v284l-28 29H923l-14-10H306l-14 10H45l-27-27V402l8-13V39z"/>
+      <g class="frame-mark"><path d="m560 14-13 11h18l13-11zm22 0-13 11h18l13-11zM1136 14l-13 11h18l13-11zm22 0-13 11h18l13-11zM121 696l13-11h-18l-13 11zm22 0 13-11h-18l-13 11zm952 0 13-11h-18l-13 11zm22 0 13-11h-18l-13 11z"/><path d="m18 319 10 12v-23zm0 24 10 12v-23zm1244 0-10-12v23zm0-24-10-12v23z"/></g>
+    </svg>
+
     <header class="topbar">
-      <a class="brand" href="#top" aria-label="Кванториум — на главную">
-        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="3"/><circle cx="20" cy="9" r="5"/><circle cx="30" cy="15" r="5"/><circle cx="27" cy="27" r="5"/><circle cx="13" cy="27" r="5"/><circle cx="10" cy="15" r="5"/><path d="M20 14v3m5.5 1-3 1.5m.5 5.5-2-2.5m-6 0-2 2.5m.5-7L10 17"/></svg></span>
-        <span class="brand-copy"><b>КВАНТОРИУМ</b><small>ЦЕНТР ТЕХНОЛОГИЙ И ТВОРЧЕСТВА</small></span>
+      <a class="brand" href="#top" aria-label="Кванториум — фотоника">
+        <span class="brand-mark" aria-hidden="true"><img class="brand-logo-img" src="quantorium-logo.png" alt="" /></span>
+        <span class="brand-divider"></span>
+        <span class="brand-copy"><b>КВАНТОРИУМ</b><strong>ФОТОНИКА</strong></span>
       </a>
-      <div class="top-status"><span class="status-light"></span><span>СИСТЕМА АКТИВНА</span><i></i><time id="clock">--:--</time></div>
+      <div class="version">
+        <span>СИСТЕМА УПРАВЛЕНИЯ v 3.2.6</span><i class="slash-set"><b></b><b></b><b></b></i>
+      </div>
     </header>
 
-    <section class="hero" aria-labelledby="pageTitle">
-      <div class="hero-copy">
-        <p class="eyebrow"><span></span>ПЛАТФОРМА НАПРАВЛЕНИЙ</p>
-        <h1 id="pageTitle">Найди свою<br><em>квантум-вселенную</em></h1>
-        <p class="hero-note">Выбирай направление и открывай мир науки, инженерии и новых идей.</p>
-      </div>
-      <aside class="system-card" aria-label="Состояние системы">
-        <div class="system-card-top">
-          <div class="system-check" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="m12 25 8 8 17-19"/></svg></div>
-          <div><span class="system-kicker">СИСТЕМА УПРАВЛЕНИЯ</span><strong id="systemState">ГОТОВА К РАБОТЕ</strong></div>
+    <section class="stage" aria-label="Квантум Фотоника">
+      <nav class="side-nav" aria-label="Разделы системы">
+        <div class="nav-item active"><svg viewBox="0 0 32 32"><rect x="5" y="5" width="8" height="8" rx="1"/><rect x="19" y="5" width="8" height="8" rx="1"/><rect x="5" y="19" width="8" height="8" rx="1"/><rect x="19" y="19" width="8" height="8" rx="1"/></svg><span>ГЛАВНАЯ</span></div>
+        <div class="nav-item"><svg viewBox="0 0 32 32"><path d="M5 26V13h6v13m3 0V6h6v20m3 0V17h5v9M4 28h25"/></svg><span>ДИАГНОСТИКА</span></div>
+        <div class="nav-item"><svg viewBox="0 0 32 32"><path d="M5 8h22M5 16h22M5 24h22"/><circle cx="12" cy="8" r="2.5"/><circle cx="21" cy="16" r="2.5"/><circle cx="15" cy="24" r="2.5"/></svg><span>УПРАВЛЕНИЕ</span></div>
+        <div class="nav-item"><svg viewBox="0 0 32 32"><rect x="5" y="7" width="22" height="21" rx="2"/><path d="M10 4v6m12-6v6M5 13h22m-15 7 3 3 6-7"/></svg><span>СОБЫТИЯ</span></div>
+        <div class="nav-item"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="4"/><path d="m13 4 .5-2h5l.5 2 3 1 2-1 3.5 3.5-1 2 1 3 2 .5v5l-2 .5-1 3 1 2-3.5 3.5-2-1-3 1-.5 2h-5l-.5-2-3-1-2 1L4.5 26l1-2-1-3-2-.5v-5l2-.5 1-3-1-2L9 6.5l2 1z"/></svg><span>НАСТРОЙКИ</span></div>
+      </nav>
+
+      <div class="building-scene" aria-label="Стеклянное здание Кванториума">
+        <img class="building-image" src="building-clean.png" alt="Стеклянное здание Кванториума Фотоника в тёмно-синей неоновой подсветке" />
+        <svg class="security-overlay" viewBox="0 0 1800 874" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+          <defs>
+            <linearGradient id="scanBeam" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#46caff" stop-opacity="0"/><stop offset=".5" stop-color="#72e4ff" stop-opacity=".72"/><stop offset="1" stop-color="#46caff" stop-opacity="0"/></linearGradient>
+            <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <ellipse class="security-orbit" cx="900" cy="437" rx="845" ry="415"/>
+          <path class="security-corners" d="M115 150V70H195 M1685 150V70H1605 M1685 724V804H1605 M115 724V804H195"/>
+          <path class="security-scan" d="M116 0H1685"><animateTransform attributeName="transform" type="translate" values="0 0;0 840;0 0" dur="6s" repeatCount="indefinite"/></path>
+        </svg>
+        <div class="camera-status"><i></i><span>CAM 01</span><b>LIVE</b></div>
+        <div class="building-sign" aria-label="Кванториум Фотоника">
+          <img src="quantorium-logo.png" alt="" />
+          <span><b>КВАНТОРИУМ</b><strong>ФОТОНИКА</strong></span>
         </div>
-        <div class="system-meter" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-        <button class="power" id="power" type="button" aria-label="Перезапустить систему"><span class="power-ring"><svg viewBox="0 0 48 48"><path d="M24 7v17M14 13a17 17 0 1 0 20 0"/></svg></span><span>ПЕРЕЗАГРУЗИТЬ СИСТЕМУ</span></button>
+      </div>
+
+      <aside class="system-card" aria-label="Состояние системы">
+        <div class="system-info"><span class="system-check"><svg viewBox="0 0 48 48"><path d="m12 25 8 8 17-19"/></svg></span><strong>СИСТЕМА<br>РАБОТАЕТ<br>СТАБИЛЬНО</strong></div>
+        <div class="system-stripes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
       </aside>
     </section>
 
-    <section class="boot-status" aria-live="polite">
-      <div class="boot-copy"><span class="boot-mark" aria-hidden="true">⌁</span><span id="loadingText">СИСТЕМА ГОТОВА К ОТКРЫТИЯМ</span><b id="loadPercent">100%</b></div>
-      <div class="progress"><span id="progressFill"></span></div>
+    <section class="metrics" aria-label="Параметры здания">
+      <article class="metric"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M18 7a4 4 0 0 1 8 0v17a9 9 0 1 1-8 0zM22 10v19m-4-2h8"/><path d="M30 10h4m-4 6h3"/></svg><div><span>ТЕМПЕРАТУРА</span><strong>22°C</strong></div><i class="metric-line"></i></article>
+      <article class="metric"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 26v9m-5 0h10m-5-9a9 9 0 0 0 5-16 9 9 0 0 0-16 6c0 4 2 8 6 10zM8 7 5 4m25 3 3-3M4 17H1m34 0h-3M9 29l-4 2m26-2 4 2"/></svg><div><span>СВЕТ</span><strong>75%</strong></div><i class="metric-line"></i></article>
+      <article class="metric"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 14h13c5 0 5-7 0-7m-9 14h22c6 0 6 8 0 8m-7-21 5 5-5 5m-8 6 5 5-5 5"/></svg><div><span>ВОЗДУХ</span><strong class="metric-pill">ХОРОШИЙ</strong></div></article>
+      <article class="metric"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4S9 18 9 25a11 11 0 0 0 22 0C31 18 20 4 20 4z"/><path d="M15 27a5 5 0 0 0 5 5"/></svg><div><span>ВЛАЖНОСТЬ</span><strong>45%</strong></div><i class="metric-line"></i></article>
+      <article class="metric"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 15a22 22 0 0 1 30 0M10 20a15 15 0 0 1 20 0m-15 5a8 8 0 0 1 10 0m-5 5h.1"/><circle cx="20" cy="31" r="1.5"/></svg><div><span>СВЯЗЬ</span><strong class="metric-pill">ОНЛАЙН</strong></div></article>
+      <a class="reboot-entry metric-reboot" href="reload.html" aria-label="Открыть экран перезагрузки"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5v13m-9-8a14 14 0 1 0 18 0"/></svg><span>ПЕРЕЗАГРУЗКА</span></a>
     </section>
 
     <section class="quantums" aria-labelledby="quantumTitle">
-      <div class="section-heading">
-        <div><p class="eyebrow"><span></span>ИССЛЕДУЙ И СОЗДАВАЙ</p><h2 id="quantumTitle">КВАНТУМЫ</h2></div>
-        <div class="selection-count"><b id="selectedCount">00</b><span>ВЫБРАНО</span></div>
+      <h1 id="quantumTitle">КВАНТУМЫ</h1>
+      <div class="quantum-grid" id="quantumGrid">
+        <div class="quantum-row top-row" id="quantumsTop"></div>
+        <div class="quantum-row bottom-row" id="quantumsBottom"></div>
       </div>
-      <div class="quantum-grid" id="quantumGrid"></div>
-      <footer class="legend">
-        <span><i class="legend-light open"></i>НАПРАВЛЕНИЕ ДОСТУПНО</span>
-        <span><i class="legend-light selected-light"></i>НАПРАВЛЕНИЕ ВЫБРАНО</span>
-        <span class="legend-id">QNTM / 2026</span>
-      </footer>
     </section>
-
-    <footer class="page-footer"><span>КВАНТОРИУМ</span><span>НАУКА · ИНЖЕНЕРИЯ · ТВОРЧЕСТВО</span><span>СОЗДАВАЙ БУДУЩЕЕ</span></footer>
-    <div class="toast" id="toast" role="status"></div>
   </main>
+  <script src="cursor.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

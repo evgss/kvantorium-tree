@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#071421" />
+  <title>Перезагрузка системы — Кванториум Фотоника</title>
+  <link rel="stylesheet" href="reload.css" />
+</head>
+<body class="reload-page">
+  <span class="virus-pointer" id="virusPointer" aria-hidden="true"><img src="virus-01.png" alt="" /></span>
+  <main class="reload-dashboard">
+    <svg class="reload-frame" viewBox="0 0 1800 1000" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M72 30H620l30 26h500l30-26h548l42 42v338l-20 25v130l20 25v338l-42 42h-548l-30-26H650l-30 26H72l-42-42V590l20-25V435l-20-25V72z" />
+      <path class="frame-accent" d="M108 30h245m1094 0h245M108 970h245m1094 0h245M30 108v110m0 564v110m1740-784v110m0 564v110" />
+    </svg>
+
+    <header class="reload-top">
+      <div class="reload-brand" aria-label="Кванториум Фотоника">
+        <img src="quantorium-logo.png" alt="" />
+        <span><b>КВАНТОРИУМ</b><strong>ФОТОНИКА</strong></span>
+      </div>
+      <div class="system-readout"><i></i><span>СИСТЕМА ПЕРЕЗАПУСКА</span><b>QTM / 02</b></div>
+    </header>
+
+    <section class="reboot-center" aria-labelledby="reloadTitle">
+      <svg class="radar-gauge" viewBox="0 0 640 420" aria-hidden="true">
+        <circle class="gauge-ring gauge-ring-outer" cx="320" cy="210" r="180" />
+        <circle class="gauge-ring gauge-ring-inner" cx="320" cy="210" r="157" />
+        <path class="gauge-arc gauge-arc-top" d="M140 210a180 180 0 0 1 360 0" />
+        <path class="gauge-arc gauge-arc-bottom" d="M188 210a132 132 0 0 0 264 0" />
+        <path class="gauge-cross" d="M320 12v26m0 344v26M116 210h25m358 0h25" />
+        <g class="gauge-ticks">
+          <path d="M320 40v15m0 310v15M149 210h15m312 0h15M199 82l11 11m220 220 11 11m0-242-11 11M210 313l-11 11" />
+          <path d="M262 48l4 15m108 294 4 15m-172-91 15-4m294-108 15-4m-263-80 8 13m174 204 8 13m-8-230-8 13m-174 204-8 13" />
+        </g>
+      </svg>
+
+      <div class="reload-title-block">
+        <p class="eyebrow"><span></span> СИСТЕМА УПРАВЛЕНИЯ · РЕЖИМ ОБНОВЛЕНИЯ</p>
+        <h1 id="reloadTitle"><i aria-hidden="true">///</i> ПЕРЕЗАГРУЗКА СИСТЕМЫ <i aria-hidden="true">///</i></h1>
+        <div class="title-rule"><span></span></div>
+      </div>
+
+      <div class="progress-shell">
+        <div class="progress-track" id="progressTrack" role="progressbar" aria-label="Ход перезагрузки" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="progress-segments" id="progressSegments" aria-hidden="true"></div>
+          <span class="progress-percent" id="progressPercent">0%</span>
+        </div>
+      </div>
+
+      <div class="load-status" id="loadStatus" aria-live="polite">
+        <span class="status-pulse"></span>
+        <span class="status-main" id="statusMain">СИСТЕМА ГОТОВА К ПЕРЕЗАГРУЗКЕ</span>
+        <span class="status-detail" id="statusDetail">НАЖМИТЕ КНОПКУ НИЖЕ</span>
+      </div>
+
+      <div class="pause-slot">
+        <div class="pause-alert" id="pauseAlert" hidden aria-live="assertive">
+          <strong>ПЕРЕЗАГРУЗКА НА ПАУЗЕ</strong>
+          <span>НЕПОЛАДКИ В КООРДИНАТАХ</span>
+        </div>
+      </div>
+
+    </section>
+
+    <footer class="reload-footer"><span>КОНТРОЛЬ ПОЛОЖЕНИЯ АКТИВЕН</span><span class="footer-dot"></span><span>QTM · PHOTONICS LAB</span></footer>
+    <div class="reload-actions">
+      <button class="start-button" id="startButton" type="button">ПЕРЕЗАГРУЗКА <span>⏻</span></button>
+      <a class="return-button" id="returnButton" href="index.html" hidden>ВЕРНУТЬСЯ К КВАНТУМАМ <span>↗</span></a>
+    </div>
+  </main>
+  <script src="cursor.js"></script>
+  <script src="reload.js"></script>
+</body>
+</html>
