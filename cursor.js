@@ -1,6 +1,6 @@
 const virusPointer = document.getElementById('virusPointer');
 const virusImage = virusPointer.querySelector('img');
-const virusVariants = Array.from({ length: 10 }, (_, index) => `virus-${String(index + 1).padStart(2, '0')}.png`);
+const virusVariants = Array.from({ length: 10 }, (_, index) => index === 8 ? 'virus-09.svg' : `virus-${String(index + 1).padStart(2, '0')}.png`);
 let virusIndex = 0;
 
 virusVariants.slice(1).forEach(source => {
