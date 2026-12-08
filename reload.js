@@ -6,6 +6,7 @@ const statusPulse = document.querySelector('.status-pulse');
 const pauseAlert = document.getElementById('pauseAlert');
 const startButton = document.getElementById('startButton');
 const returnButton = document.getElementById('returnButton');
+const bootMessage = document.getElementById('bootMessage');
 const segmentCount = 13;
 const segmentsRoot = document.getElementById('progressSegments');
 const segments = Array.from({ length: segmentCount }, () => {
@@ -56,7 +57,21 @@ function complete() {
   statusDetail.textContent = 'СОЕДИНЕНИЕ УСТАНОВЛЕНО';
   statusPulse.style.background = '#56e7b0';
   statusPulse.style.boxShadow = '0 0 10px #56e7b0';
-  returnButton.hidden = false;
+  returnButton.hidden = true;
+  document.body.classList.add('is-complete');
+  window.setTimeout(beginSystemRestart, 1500);
+}
+
+function beginSystemRestart() {
+  if (state !== 'complete') return;
+  state = 'restarting';
+  document.body.classList.remove('is-complete');
+  document.body.classList.add('is-restarting');
+  statusMain.textContent = 'ПЕРЕЗАПУСК КВАНТОВОГО ПРОСТРАНСТВА';
+  statusDetail.textContent = 'СИСТЕМА СКОРО БУДЕТ ГОТОВА';
+  window.setTimeout(() => { bootMessage.textContent = 'СИНХРОНИЗИРУЕМ НАПРАВЛЕНИЯ'; }, 1450);
+  window.setTimeout(() => { bootMessage.textContent = 'ЗАПУСКАЕМ ГЛАВНЫЙ ЭКРАН'; }, 3150);
+  window.setTimeout(() => { window.location.replace('./index.html?boot=1'); }, 5200);
 }
 
 startButton.addEventListener('click', () => {

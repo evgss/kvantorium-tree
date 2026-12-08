@@ -28,6 +28,11 @@ const bottomItems=[
   {name:'АЭРО',icon:'aero'}
 ];
 const selection=new Set();
+if(new URLSearchParams(window.location.search).has('boot')){
+  document.body.classList.add('system-booting');
+  window.history.replaceState(null,'',`${window.location.pathname}${window.location.hash}`);
+  window.setTimeout(()=>document.body.classList.remove('system-booting'),2800);
+}
 function renderQuantum({name,icon:key}){
   return `<button class="quantum-card" type="button" aria-pressed="false" aria-label="${name}: не выбрано" data-name="${name}">${icons[key]}<span class="tile-name">${name}</span><span class="tile-lamp" aria-hidden="true"></span></button>`;
 }
