@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#071421" />
+  <title>Новогодний конструктор — Кванториум Фотоника</title>
+  <link rel="stylesheet" href="newyear.css?v=20261218-1" />
+</head>
+<body>
+  <main class="holiday-shell">
+    <section class="builder-view" id="builderView">
+      <div class="builder-board">
+        <section class="choice-panel" aria-label="Настройка украшений">
+          <div class="step-heading"><span>01</span><div><h2>Выбери фигуру</h2></div></div>
+          <div class="figure-options" id="figureOptions"></div>
+
+          <div class="step-heading color-step"><span>02</span><div><h2>Выбери цвет</h2></div></div>
+          <div class="color-options" id="colorOptions"></div>
+
+          <button class="add-piece-button" id="addPieceButton" type="button" disabled>
+            <span class="add-symbol">＋</span><span>ДОБАВИТЬ В НАБОР</span>
+          </button>
+        </section>
+
+        <aside class="set-panel" aria-label="Выбранный набор">
+          <div class="set-heading"><div><h2>Выбор</h2></div></div>
+          <div class="selected-pieces" id="selectedPieces">
+            <div class="empty-set" id="emptySet"><span class="empty-orbit"><i>✧</i></span><b>Пока здесь пусто</b></div>
+          </div>
+          <button class="start-show-button" id="startShowButton" type="button" disabled>НАЧАТЬ</button>
+          <div class="builder-shortcuts" aria-label="Управление показом">
+            <span><kbd>I</kbd> запустить анимацию</span>
+            <span><kbd>Esc</kbd> вернуться к выбору</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="showcase-view" id="showcaseView" hidden aria-label="Показ праздничных украшений">
+      <div class="showcase-stage" id="showcaseStage">
+        <div class="stage-halo" aria-hidden="true"></div>
+        <div class="ornament-field" id="ornamentField" aria-hidden="true"></div>
+        <div class="vortex" id="vortex" aria-hidden="true">
+          <span class="vortex-ring ring-one"></span><span class="vortex-ring ring-two"></span><span class="vortex-ring ring-three"></span>
+          <span class="vortex-core"></span><div class="vortex-particles" id="vortexParticles"></div>
+        </div>
+        <div class="chosen-gallery" id="chosenGallery" aria-label="Твой выбранный набор"></div>
+      </div>
+
+    </section>
+
+  </main>
+  <script src="newyear.js?v=20261218-1"></script>
+</body>
+</html>
